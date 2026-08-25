@@ -1,0 +1,17 @@
+[
+  {
+    "event": "tabuk",
+    "seasonal_clues": ["heat", "hardship", "thirst"],
+    "analysis_note": "Used as seasonal compatibility evidence, not as absolute proof."
+  },
+  {
+    "event": "ramadan",
+    "seasonal_clues": ["ramda_heat_association"],
+    "analysis_note": "Month name preserves a possible historical seasonal memory."
+  },
+  {
+    "event": "rabi_al_awwal",
+    "seasonal_clues": ["spring_name_association"],
+    "analysis_note": "Requires caution because lunar calendars drift without intercalation."
+  }
+]
