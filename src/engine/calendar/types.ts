@@ -5,6 +5,7 @@ export interface CalendarResult {
   season: string;
   weekday?: string;
   confidence: number;
+  notes?: string[];
 }
 
 export interface CalendarModel {
