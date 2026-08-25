@@ -1,20 +1,10 @@
 [
-  {
-    "id": "quran_9_36_37",
-    "title": "Quran 9:36-37 on Nasii",
-    "category": "primary_text",
-    "notes": "Foundation for discussions about the prohibition of Nasii."
-  },
-  {
-    "id": "biruni",
-    "title": "Al-Biruni - Chronology of Ancient Nations",
-    "category": "historical_calendar_study",
-    "notes": "Important medieval discussion of ancient calendars and intercalation."
-  },
-  {
-    "id": "iranica_calendars",
-    "title": "Encyclopaedia Iranica - Calendars in the Islamic Period",
-    "category": "modern_reference",
-    "notes": "Discusses lunar calendars, intercalation theories, and month-name seasonal implications."
-  }
+  { "id": "quran-9-36-37", "title": "Qur'an 9:36–37", "category": "primary", "note": "Twelve months and the prohibition of nasīʾ; interpretations of the mechanism differ." },
+  { "id": "muslim-monday", "title": "Sahih Muslim — Monday fasting report", "category": "hadith", "note": "Reports Monday as the day of birth and revelation; it does not supply a civil year." },
+  { "id": "ibn-hisham", "title": "Ibn Hisham, al-Sirah al-Nabawiyyah", "category": "sira", "note": "Preserves early sira chronology, including the Year of the Elephant tradition." },
+  { "id": "tabari", "title": "Al-Tabari, History", "category": "chronology", "note": "Records competing chronological reports rather than one uncontested date." },
+  { "id": "bukhari-hajj", "title": "Sahih al-Bukhari — Farewell Pilgrimage reports", "category": "hadith", "note": "Provides weekday and ritual-sequence anchors for 10 AH." },
+  { "id": "biruni", "title": "Al-Biruni, The Chronology of Ancient Nations", "category": "chronology", "note": "Classical comparative discussion of calendars and intercalation." },
+  { "id": "hamidullah", "title": "Muhammad Hamidullah — calendar reconstruction", "category": "modern-study", "note": "A modern reconstruction proposal; represented as a hypothesis, not consensus." },
+  { "id": "ioh", "title": "Hideyuki Ioh — pre-Islamic Meccan calendar study", "category": "modern-study", "note": "Modern analysis of competing readings of the pre-Islamic calendar." }
 ]

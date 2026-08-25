@@ -32,6 +32,27 @@ This project is not a simple timeline. It is a research laboratory combining:
 - Nasi'/intercalation model
 - Lunisolar approximation models
 
-## Status
+## Run locally
 
-Early architecture phase.
+```bash
+npm install
+npm run dev
+```
+
+Quality checks:
+
+```bash
+npm test
+npm run lint
+npm run build
+```
+
+## Current scope
+
+- Bilingual Arabic/English research interface
+- Interactive 550–650 CE timeline
+- Lunar-only and experimental Nasiʾ model comparison
+- Source-linked event detail and evidence graph
+- Explicit confidence labels and compatibility scores
+
+Candidate dates and scores are research hypotheses, not declarations of historical fact. Every displayed event links to the sources or studies that inform it, and the interface keeps evidence, interpretation, calculation, and result as separate layers.
