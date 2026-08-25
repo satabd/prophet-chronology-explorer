@@ -1,0 +1,32 @@
+[
+  {
+    "id": "birth",
+    "name": "Birth of Prophet Muhammad ﷺ",
+    "traditional_reference": "Year of the Elephant",
+    "candidate_models": ["569_nasi", "571_lunar"],
+    "evidence": ["weekday_monday", "early_sirah_reports"],
+    "confidence": "medium"
+  },
+  {
+    "id": "revelation",
+    "name": "First Revelation",
+    "hijri_reference": "Ramadan, age approximately 40",
+    "candidate_models": ["all"],
+    "evidence": ["age_constraint"],
+    "confidence": "high"
+  },
+  {
+    "id": "hijrah",
+    "name": "Hijrah to Madinah",
+    "hijri_reference": "Rabi al-Awwal 1 AH",
+    "evidence": ["weekday", "early_calendar_anchor"],
+    "confidence": "high"
+  },
+  {
+    "id": "farewell_hajj",
+    "name": "Farewell Pilgrimage",
+    "hijri_reference": "9 Dhul Hijjah 10 AH",
+    "evidence": ["farewell_sermon", "hajj_anchor"],
+    "confidence": "high"
+  }
+]
