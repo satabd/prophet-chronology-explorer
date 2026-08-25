@@ -1,0 +1,20 @@
+[
+  {
+    "id": "quran_9_36_37",
+    "title": "Quran 9:36-37 on Nasii",
+    "category": "primary_text",
+    "notes": "Foundation for discussions about the prohibition of Nasii."
+  },
+  {
+    "id": "biruni",
+    "title": "Al-Biruni - Chronology of Ancient Nations",
+    "category": "historical_calendar_study",
+    "notes": "Important medieval discussion of ancient calendars and intercalation."
+  },
+  {
+    "id": "iranica_calendars",
+    "title": "Encyclopaedia Iranica - Calendars in the Islamic Period",
+    "category": "modern_reference",
+    "notes": "Discusses lunar calendars, intercalation theories, and month-name seasonal implications."
+  }
+]
