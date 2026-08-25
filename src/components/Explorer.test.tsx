@@ -1,10 +1,14 @@
 import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import { Explorer } from "./Explorer";
+import { LocaleProvider } from "./LocaleProvider";
+import { SiteHeader } from "./SiteHeader";
+
+const renderExplorer = () => render(<LocaleProvider><SiteHeader /><Explorer /></LocaleProvider>);
 
 describe("Explorer", () => {
   it("switches models and updates the candidate birth event", () => {
-    render(<Explorer />);
+    renderExplorer();
 
     expect(screen.getByRole("button", { name: /571 CE/i })).toBeInTheDocument();
     fireEvent.click(screen.getByRole("tab", { name: /Nasi/i }));
@@ -13,7 +17,7 @@ describe("Explorer", () => {
   });
 
   it("opens a source-linked detail panel when an event is selected", () => {
-    render(<Explorer />);
+    renderExplorer();
 
     fireEvent.click(screen.getByRole("button", { name: /Hijrah/i }));
     expect(screen.getByRole("heading", { name: /Hijrah to Madinah/i })).toBeInTheDocument();
@@ -21,7 +25,7 @@ describe("Explorer", () => {
   });
 
   it("switches the interface direction to Arabic", () => {
-    render(<Explorer />);
+    renderExplorer();
 
     fireEvent.click(screen.getByRole("button", { name: "العربية" }));
     expect(screen.getByTestId("explorer")).toHaveAttribute("dir", "rtl");

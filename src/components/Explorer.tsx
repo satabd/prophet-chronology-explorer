@@ -1,17 +1,16 @@
 "use client";
 
 import * as Tabs from "@radix-ui/react-tabs";
-import { BookOpen, CalendarDays, FlaskConical, Languages, Network, Scale } from "lucide-react";
+import { BookOpen, FlaskConical, Network, Scale } from "lucide-react";
 import { useMemo, useState } from "react";
 import { EvidenceGraph } from "./EvidenceGraph";
 import { Timeline } from "./Timeline";
 import { getEventsForModel, researchData, type ModelId } from "@/lib/research";
 import { eventText, sourceText } from "@/lib/translations";
-
-type Locale = "en" | "ar";
+import { useLocale } from "./LocaleProvider";
 
 export function Explorer() {
-  const [locale, setLocale] = useState<Locale>("en");
+  const { locale } = useLocale();
   const [model, setModel] = useState<Exclude<ModelId, "all">>("lunar-only");
   const events = useMemo(() => getEventsForModel(model), [model]);
   const [selectedId, setSelectedId] = useState("hijrah");
@@ -47,12 +46,6 @@ export function Explorer() {
 
   return (
     <main className="explorer" data-testid="explorer" dir={isAr ? "rtl" : "ltr"}>
-      <header className="topbar">
-        <a className="brand" href="#top"><span className="brand-mark"><CalendarDays size={19} /></span><span>{isAr ? <>مستكشف <b>التسلسل النبوي</b></> : <>Prophet Chronology <b>Explorer</b></>}</span></a>
-        <nav aria-label="Main navigation"><a href="#timeline">{copy.nav[0]}</a><a href="#evidence">{copy.nav[1]}</a><a href="#method">{copy.nav[2]}</a></nav>
-        <button className="language" onClick={() => setLocale(isAr ? "en" : "ar")}><Languages size={16} />{isAr ? "English" : "العربية"}</button>
-      </header>
-
       <section className="hero" id="top">
         <div className="eyebrow"><FlaskConical size={15} />{copy.lab}</div>
         <h1>{copy.title}</h1>
