@@ -1,0 +1,17 @@
+[
+  {
+    "id": "lunar-only",
+    "name": "Lunar Calendar Model",
+    "description": "Pure lunar progression without intercalation"
+  },
+  {
+    "id": "nasi-model",
+    "name": "Nasi Intercalation Model",
+    "description": "Research model including possible pre-Islamic intercalation"
+  },
+  {
+    "id": "lunisolar-19",
+    "name": "19 Year Lunisolar Approximation",
+    "description": "Experimental lunisolar reconstruction"
+  }
+]
