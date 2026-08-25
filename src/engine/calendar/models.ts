@@ -6,7 +6,14 @@ export const calendarModels: CalendarModel[] = [
     name: 'Pure Lunar Calendar',
     description: '12 lunar months without intercalation.',
     convert(year, month, day) {
-      return { yearCE: year, month, day, season: 'unknown', confidence: 0.5 };
+      return {
+        yearCE: year,
+        month,
+        day,
+        season: 'unknown',
+        confidence: 0.5,
+        notes: ['Season calculation pending']
+      };
     }
   },
   {
@@ -14,7 +21,14 @@ export const calendarModels: CalendarModel[] = [
     name: 'Nasi / Intercalated Calendar',
     description: 'Research model for pre-Islamic intercalation.',
     convert(year, month, day) {
-      return { yearCE: year, month, day, season: 'unknown', confidence: 0.5 };
+      return {
+        yearCE: year,
+        month,
+        day,
+        season: 'unknown',
+        confidence: 0.5,
+        notes: ['Intercalation rules remain configurable']
+      };
     }
   }
 ];
