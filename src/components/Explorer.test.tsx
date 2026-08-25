@@ -26,5 +26,11 @@ describe("Explorer", () => {
     fireEvent.click(screen.getByRole("button", { name: "العربية" }));
     expect(screen.getByTestId("explorer")).toHaveAttribute("dir", "rtl");
     expect(screen.getByText("مختبر زمني تفاعلي")).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "مستكشف الخط الزمني" })).toBeInTheDocument();
+    expect(screen.getByText("الحدث المحدد")).toBeInTheDocument();
+    expect(screen.getByText("من المصدر إلى النموذج")).toBeInTheDocument();
+    expect(screen.queryByText("Timeline explorer")).not.toBeInTheDocument();
+    expect(screen.queryByText("SELECTED EVENT")).not.toBeInTheDocument();
+    expect(screen.queryByText("Strong anchor")).not.toBeInTheDocument();
   });
 });
