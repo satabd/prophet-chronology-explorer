@@ -22,7 +22,6 @@ export interface SimulationResult {
   solarDay: number | null;
   season: Season | "undetermined";
   rangeDays: number | null;
-  confidence: number;
   assumptions: string[];
   warning?: string;
 }
@@ -75,6 +74,28 @@ function formatJulianDate(year: number, month: number, day: number) {
   return `${day} ${MONTH_NAMES[month - 1]} ${year} (Julian)`;
 }
 
+function isIslamicTabularLeapYear(year: number) {
+  return ((11 * year + 14) % 30) < 11;
+}
+
+function tabularMonthLength(year: number, month: number) {
+  if (month === 12) return isIslamicTabularLeapYear(year) ? 30 : 29;
+  return month % 2 === 1 ? 30 : 29;
+}
+
+function invalidResult(message: string): SimulationResult {
+  return {
+    yearCE: null,
+    julianDate: null,
+    weekday: null,
+    solarDay: null,
+    season: "undetermined",
+    rangeDays: null,
+    assumptions: ["The requested date is outside the selected tabular calendar."],
+    warning: message,
+  };
+}
+
 /**
  * Illustrative drift only. The lunar-only series uses the mean tropical/lunar
  * difference. The intercalated series uses a conventional 7-leap-months-in-19-years
@@ -98,6 +119,14 @@ export function getMonthDriftSeries(modelId: SimulatorModelId, month: number, st
 }
 
 export function simulateCalendarDate(input: SimulationInput): SimulationResult {
+  if (!Number.isInteger(input.yearAH) || input.yearAH < 1 || !Number.isInteger(input.month) || input.month < 1 || input.month > 12 || !Number.isInteger(input.day) || input.day < 1) {
+    return invalidResult("Invalid Hijri date for the tabular calendar.");
+  }
+
+  if (input.modelId === "lunar-only" && input.day > tabularMonthLength(input.yearAH, input.month)) {
+    return invalidResult("Invalid day for this month in the astronomical tabular calendar.");
+  }
+
   if (input.modelId === "nasi-intercalated") {
     return {
       yearCE: null,
@@ -106,7 +135,6 @@ export function simulateCalendarDate(input: SimulationInput): SimulationResult {
       solarDay: null,
       season: "undetermined",
       rangeDays: null,
-      confidence: 0.2,
       assumptions: [
         "The historical Meccan intercalation phase and leap-month placement are not securely known.",
         "The 19-year visualization is illustrative only and is not used to manufacture a civil date.",
@@ -126,7 +154,6 @@ export function simulateCalendarDate(input: SimulationInput): SimulationResult {
     solarDay,
     season: seasonForDay(solarDay),
     rangeDays: 1,
-    confidence: input.yearAH >= 10 ? 0.72 : 0.52,
     assumptions: [
       "Standard astronomical tabular Islamic calendar (epoch: 15 July 622 Julian).",
       "This is a calculated calendar, not a reconstruction of actual crescent observation.",

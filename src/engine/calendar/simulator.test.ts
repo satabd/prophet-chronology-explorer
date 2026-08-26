@@ -33,4 +33,18 @@ describe("calendar simulator", () => {
     expect(result.julianDate).toBeNull();
     expect(result.warning).toMatch(/No exact CE date/);
   });
+
+  it("rejects a thirtieth day in a 29-day tabular month", () => {
+    const result = simulateCalendarDate({ modelId: "lunar-only", yearAH: 10, month: 2, day: 30 });
+
+    expect(result.julianDate).toBeNull();
+    expect(result.warning).toMatch(/invalid/i);
+  });
+
+  it("rejects 30 Dhu al-Hijjah in a non-leap tabular year", () => {
+    const result = simulateCalendarDate({ modelId: "lunar-only", yearAH: 3, month: 12, day: 30 });
+
+    expect(result.julianDate).toBeNull();
+    expect(result.warning).toMatch(/invalid/i);
+  });
 });

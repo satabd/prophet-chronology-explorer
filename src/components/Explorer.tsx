@@ -66,7 +66,7 @@ export function Explorer() {
       <section className="analysis-grid" id="evidence">
         <article className="detail-card">
           <div className="card-kicker"><BookOpen size={15} />{copy.selected}</div>
-          <div className="detail-title"><div><h2>{isAr ? selected.nameAr : selected.name}</h2><p>{selectedText.hijri}</p></div><div className="score"><strong>{selected.score}</strong><span>/100<br />{copy.fit}</span></div></div>
+          <div className="detail-title"><div><h2>{isAr ? selected.nameAr : selected.name}</h2><p>{selectedText.hijri}</p></div><div className="score"><strong>—</strong><span>{isAr ? "لم تُحسب بعد" : "not yet scored"}<br />{copy.fit}</span></div></div>
           <p className="summary">{isAr ? selected.summaryAr : selected.summary}</p>
           <div className="metadata"><span><small>{copy.date}</small>{selectedText.date}</span><span><small>{copy.confidence}</small><b className={`badge ${selected.confidence}`}>{isAr ? ({high:"مرتفعة",medium:"متوسطة",low:"منخفضة"}[selected.confidence]) : selected.confidence}</b></span><span><small>{copy.sources}</small>{sources.length} {copy.linked}</span></div>
           <div className="source-list">

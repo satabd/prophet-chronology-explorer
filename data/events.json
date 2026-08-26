@@ -47,7 +47,7 @@
     "civil_calendar": "Julian",
     "date_status": "model-dependent",
     "models": ["all"],
-    "sources": ["ibn-hisham", "tabari", "uu-early-islam", "zein-elwakil-2021"],
+    "sources": ["ibn-hisham", "tabari", "van-gent", "zein-elwakil-2021"],
     "confidence": "high",
     "note": "The year 622 CE is secure. Civil dates are model-dependent: a standard-lunar reconstruction can place Quba on Monday 20 September 622 and Medina on Friday 24 September; an intercalation-aware Utrecht reconstruction places arrival near Yathrib on Monday 28 June and entry on Friday 2 July 622."
   },
@@ -99,7 +99,7 @@
     "civil_calendar": "Julian",
     "date_status": "model-dependent",
     "models": ["all"],
-    "sources": ["ibn-hisham", "bukhari-tabuk", "uu-early-islam"],
+    "sources": ["ibn-hisham", "bukhari-tabuk", "van-gent"],
     "confidence": "medium",
     "note": "Bukhari 4418 supplies strong seasonal evidence (severe heat, ripe fruit, attractive shade) but not an exact civil date. The tension between that description and calendar reconstructions should remain visible."
   },
@@ -110,9 +110,9 @@
     "hijri_reference": "9 Dhu al-Hijjah, 10 AH",
     "civil_date": "Friday 6 March 632",
     "civil_calendar": "Julian",
-    "date_status": "strong-anchor",
+    "date_status": "calculated-strong-weekday-fit",
     "models": ["all"],
-    "sources": ["bukhari-arafat-friday", "zein-elwakil-2021", "quran-9-36-37"],
+    "sources": ["bukhari-hajj", "zein-elwakil-2021", "quran-9-36-37"],
     "confidence": "high",
     "note": "This is the strongest day-level anchor in the project. The Friday report matches 9 Dhu al-Hijjah under the standard astronomical tabular epoch (15 July 622 Julian)."
   },

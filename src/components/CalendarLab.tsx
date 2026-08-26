@@ -51,12 +51,12 @@ export function CalendarLab(){
         <div className="result-number"><strong>{result.yearCE??"—"}</strong><span>{ar?"السنة المدنية المحسوبة":"computed civil year"}</span></div>
         {result.julianDate?<p><b>{ar?"التاريخ اليولياني":"Julian date"}:</b> {result.julianDate}</p>:null}
         {result.weekday?<p><b>{ar?"يوم الأسبوع":"Weekday"}:</b> {result.weekday}</p>:null}
-        {result.warning?<div className="assumption-box"><Info size={17}/><p>{ar?"لا يمكن إعطاء تاريخ مدني دقيق من نموذج النسيء العام قبل تحديد طور الكبس وموضع الشهر المضاف.":result.warning}</p></div>:null}
+        {result.warning?<div className="assumption-box"><Info size={17}/><p>{ar?(result.warning.includes("Invalid")?"التاريخ الهجري المدخل غير صالح في التقويم الجدولي المحدد.":"لا يمكن إعطاء تاريخ مدني دقيق من نموذج النسيء العام قبل تحديد طور الكبس وموضع الشهر المضاف."):result.warning}</p></div>:null}
         <div className="result-metrics">
           <div><small>{ar?"اليوم الشمسي":"SOLAR DAY"}</small><b>{result.solarDay??"—"}</b></div>
           <div><small>{ar?"الفصل":"SEASON"}</small><b>{seasons[result.season][ar?1:0]}</b></div>
           <div><small>{ar?"النطاق":"RANGE"}</small><b>{result.rangeDays===null?"—":`±${result.rangeDays} ${ar?"يوم":"days"}`}</b></div>
-          <div><small>{ar?"الثقة":"CONFIDENCE"}</small><b>{Math.round(result.confidence*100)}%</b></div>
+          <div><small>{ar?"نوع الناتج":"OUTPUT TYPE"}</small><b>{result.julianDate?(ar?"حساب جدولي":"Tabular calculation"):(ar?"غير محدد":"Undefined")}</b></div>
         </div>
         <div className="assumption-box"><Info size={17}/><div><b>{ar?"الافتراضات الفعالة":"Active assumptions"}</b>{result.assumptions.map((item,i)=><p key={`${item}-${i}`}>{ar?(assumptionsAr[i]??item):item}</p>)}</div></div>
       </section>
