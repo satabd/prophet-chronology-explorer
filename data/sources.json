@@ -1,14 +1,166 @@
 [
-  { "id": "quran-9-36-37", "title": "Qur'an 9:36–37", "category": "primary", "note": "Establishes twelve months and condemns nasīʾ; the precise pre-Islamic mechanism remains disputed." },
-  { "id": "muslim-monday", "title": "Sahih Muslim 1162e — Monday fasting report", "category": "hadith", "url": "https://sunnah.com/muslim/13/256", "note": "States that Monday was the day of the Prophet's birth and the sending-down of revelation; it gives no civil year." },
-  { "id": "bukhari-arafat-friday", "title": "Sahih al-Bukhari 45 / 7268 — Arafat on Friday", "category": "hadith", "url": "https://sunnah.com/bukhari/2/38", "note": "Umar identifies the day of Arafat on which Qur'an 5:3 was revealed as a Friday; this is a strong weekday anchor for the Farewell Pilgrimage." },
-  { "id": "bukhari-tabuk", "title": "Sahih al-Bukhari 4418 — Ka'b ibn Malik and Tabuk", "category": "hadith", "url": "https://sunnah.com/bukhari/64/440", "note": "Describes severe heat, long travel, ripe fruit and attractive shade during the Tabuk expedition; useful as seasonal evidence, not an exact civil-date proof." },
-  { "id": "ibn-hisham", "title": "Ibn Hisham, al-Sirah al-Nabawiyyah", "category": "sira", "note": "Preserves early sira chronology, including the Year of the Elephant tradition and major Medinan events." },
-  { "id": "tabari", "title": "Al-Tabari, History", "category": "chronology", "note": "Records competing chronological reports rather than one uncontested date." },
-  { "id": "biruni", "title": "Al-Biruni, The Chronology of Ancient Nations", "category": "chronology", "note": "Classical comparative discussion of calendars and intercalation." },
-  { "id": "hamidullah", "title": "Muhammad Hamidullah — nasīʾ / Hijrah calendar reconstruction", "category": "modern-study", "note": "Proposes an intercalated reconstruction including Monday 17 June 569 Julian for 12 Rabi I 53 BH and model-dependent dates for later events; represented here as a hypothesis, not consensus." },
-  { "id": "akgur", "title": "A. Necati Akgür — birth and Hijrah chronology study", "category": "modern-study", "url": "https://isamveri.org/pdfdrg/D00130/1993_84/1993_84_AKGURN.pdf", "note": "Discusses both the non-intercalated 20 April 571 Julian result and intercalation-based alternatives, including Hamidullah's 17 June 569 proposal." },
-  { "id": "ioh", "title": "Hideyuki Ioh — pre-Islamic Meccan calendar study", "category": "modern-study", "note": "Modern analysis of competing readings of the pre-Islamic calendar." },
-  { "id": "uu-early-islam", "title": "Robert H. van Gent — Arabian Calendar During the Life of Muhammad and Early Islam", "category": "modern-study", "url": "https://webspace.science.uu.nl/~gent0113/islam/islam_tabcal_early_islam.htm", "note": "Provides an intercalation-aware reconstruction and explicitly warns that civil dates before 10 AH can differ by one or more lunar months depending on the assumed scheme." },
-  { "id": "zein-elwakil-2021", "title": "Ibrahim Zein & Ahmed El-Wakil (2021), On the Origins of the Hijri Calendar", "category": "modern-study", "url": "https://doi.org/10.3390/rel12010042", "note": "Peer-reviewed date-verification study comparing standard astronomical/civil tabular calendars and competing early-Islamic chronologies." }
+  {
+    "id": "quran-9-36-37",
+    "title_en": "Qur'an 9:36–37",
+    "title_ar": "القرآن الكريم 9:36–37",
+    "category": "primary",
+    "facts_en": ["The number of months is twelve.", "Four months are sacred.", "Nasīʾ is condemned, but the verses do not mechanically define the historical procedure."],
+    "facts_ar": ["عدد الشهور اثنا عشر شهراً.", "منها أربعة حرم.", "النسيء مدان، لكن الآيتين لا تحددان وحدهما آليته التاريخية التفصيلية."],
+    "status": "primary-anchor"
+  },
+  {
+    "id": "quran-2-185",
+    "title_en": "Qur'an 2:185",
+    "title_ar": "القرآن الكريم 2:185",
+    "category": "primary",
+    "facts_en": ["Ramadan is identified as the month in which the Qur'an was sent down."],
+    "facts_ar": ["يربط النص شهر رمضان بنزول القرآن."],
+    "status": "primary-anchor"
+  },
+  {
+    "id": "quran-5-3",
+    "title_en": "Qur'an 5:3",
+    "title_ar": "القرآن الكريم 5:3",
+    "category": "primary",
+    "facts_en": ["The verse is linked by the report of Umar to the Day of Arafat in the Farewell Pilgrimage."],
+    "facts_ar": ["يربط خبر عمر الآية بيوم عرفة في حجة الوداع."],
+    "status": "primary-anchor"
+  },
+  {
+    "id": "muslim-monday",
+    "title_en": "Sahih Muslim 1162e — Monday fasting report",
+    "title_ar": "صحيح مسلم 1162هـ — رواية صيام الاثنين",
+    "category": "hadith",
+    "url": "https://sunnah.com/muslim/13/256",
+    "facts_en": ["Monday is identified as the Prophet's birth weekday.", "Monday is also linked to the sending-down of revelation.", "No civil year or numbered Rabi I day is supplied."],
+    "facts_ar": ["يحدد الاثنين كيوم ميلاد النبي ﷺ.", "ويربط الاثنين أيضاً بنزول الوحي.", "لا يعطي سنة مدنية ولا رقماً محدداً ليوم ربيع الأول."],
+    "status": "strong-anchor"
+  },
+  {
+    "id": "bukhari-hajj",
+    "title_en": "Sahih al-Bukhari 45 / 7268 — Arafat on Friday",
+    "title_ar": "صحيح البخاري 45 / 7268 — عرفة يوم الجمعة",
+    "category": "hadith",
+    "url": "https://sunnah.com/bukhari/2/38",
+    "facts_en": ["Umar identifies the day associated with Qur'an 5:3 as the Day of Arafat and Friday."],
+    "facts_ar": ["يحدد عمر اليوم المرتبط بآية 5:3 بأنه يوم عرفة ويوم جمعة."],
+    "status": "strong-anchor"
+  },
+  {
+    "id": "bukhari-tabuk",
+    "title_en": "Sahih al-Bukhari 4418 — Tabuk",
+    "title_ar": "صحيح البخاري 4418 — تبوك",
+    "category": "hadith",
+    "url": "https://sunnah.com/bukhari:4418",
+    "facts_en": ["Tabuk is described as occurring in severe heat.", "The journey was long.", "Fruit was ripe and shade attractive."],
+    "facts_ar": ["تصف الرواية تبوك بالحر الشديد.", "وتذكر طول السفر.", "وكانت الثمار قد نضجت وكان الظل مرغوباً."],
+    "status": "seasonal-anchor"
+  },
+  {
+    "id": "ibn-hisham",
+    "title_en": "Ibn Hisham, al-Sirah al-Nabawiyyah",
+    "title_ar": "ابن هشام، السيرة النبوية",
+    "category": "sira",
+    "facts_en": ["Used for early sira chronology, the Year of the Elephant tradition, Hijrah sequence and campaign reports."],
+    "facts_ar": ["يستخدم لتسلسل السيرة المبكر ورواية عام الفيل والهجرة والمغازي."],
+    "status": "reported-tradition"
+  },
+  {
+    "id": "tabari",
+    "title_en": "Al-Tabari, History",
+    "title_ar": "الطبري، التاريخ",
+    "category": "chronology",
+    "facts_en": ["Preserves competing chronological reports; disagreement must remain visible."],
+    "facts_ar": ["يحفظ روايات زمنية متنافسة، ويجب إبقاء الاختلاف ظاهراً."],
+    "status": "reported-tradition"
+  },
+  {
+    "id": "biruni",
+    "title_en": "Al-Biruni, The Chronology of Ancient Nations",
+    "title_ar": "البيروني، الآثار الباقية",
+    "category": "chronology",
+    "facts_en": ["Discusses intercalation among the ancient Arabs and seasonal/trading motives.", "Month-name etymologies are treated cautiously rather than as standalone proof."],
+    "facts_ar": ["يناقش كبس العرب ودوافعه الموسمية والتجارية.", "ويجعل دلالات أسماء الشهور قرائن تحتاج إلى الحذر وليست براهين مستقلة."],
+    "status": "classical-calendar-source"
+  },
+  {
+    "id": "mahmud-falaki",
+    "title_en": "Mahmud Pasha al-Falaki — birth/Hijrah calendar reconstruction",
+    "title_ar": "محمود باشا الفلكي — إعادة بناء تقويم الميلاد والهجرة",
+    "category": "modern-study",
+    "facts_en": ["Later literature attributes to this reconstruction Monday 20 April 571 Julian as approximately 9 Rabi I."],
+    "facts_ar": ["تنسب الأدبيات اللاحقة إلى هذا النموذج الاثنين 20 أبريل 571 يولياني، بما يقارب 9 ربيع الأول."],
+    "status": "reconstruction",
+    "note": "Original-edition bibliographic details still require direct verification."
+  },
+  {
+    "id": "hamidullah",
+    "title_en": "Muhammad Hamidullah (1969), The Nasi', the Hijrah Calendar and the Need of Preparing a New Concordance...",
+    "title_ar": "محمد حميد الله (1969)، النسيء وتقويم الهجرة والحاجة إلى مطابقة جديدة...",
+    "category": "modern-study",
+    "url": "https://catalogue.bnf.fr/ark:/12148/cb39404929g",
+    "facts_en": ["Proposes an intercalation-based chronology including Monday 17 June 569 Julian for the birth, Monday 22 December 609 for first revelation, Sunday 21 March 622 for reconstructed 1 Muharram 1 AH, Monday 31 May 622 for Hijrah/Quba, and Friday 18 November 623 for Badr."],
+    "facts_ar": ["يقترح نموذجاً مكبوساً يتضمن الاثنين 17 يونيو 569 للميلاد، والاثنين 22 ديسمبر 609 لبدء الوحي، والأحد 21 مارس 622 لبداية 1 محرم 1هـ في نموذجه، والاثنين 31 مايو 622 للهجرة/قباء، والجمعة 18 نوفمبر 623 لبدر."],
+    "status": "reconstruction"
+  },
+  {
+    "id": "akgur",
+    "title_en": "A. Necati Akgür (1993), Nesî’li Takvimde Hz. Peygamber’in Doğumu ve Hicret Günleri",
+    "title_ar": "أ. نجاتي أكغور (1993)، ميلاد النبي وأيام الهجرة في التقويم ذي النسيء",
+    "category": "modern-study",
+    "url": "https://osmanlitakvimleri.com/bibliography/",
+    "facts_en": ["Explicitly studies birth and Hijrah chronology under an intercalated calendar and compares alternative reconstructions."],
+    "facts_ar": ["يدرس صراحة كرونولوجيا الميلاد والهجرة ضمن تقويم مكبوس ويقارن إعادات بناء بديلة."],
+    "status": "reconstruction"
+  },
+  {
+    "id": "ioh",
+    "title_en": "Hideyuki Ioh (2014), The Calendar in Pre-Islamic Mecca",
+    "title_ar": "هيديوكي إيوه (2014)، التقويم في مكة قبل الإسلام",
+    "category": "modern-study",
+    "url": "https://doi.org/10.1163/15700585-12341319",
+    "facts_en": ["Argues for a lunisolar Meccan calendar and intercalation by Banu Kinana.", "Proposes leap months after Dhu al-Hijjah in 1/623, 3/625 and 6/628.", "Reconstructs a Medina arrival around 28 June 622 and Badr roughly two months earlier than standard correspondence."],
+    "facts_ar": ["يرى وجود تقويم مكي قمري شمسي وكبس تنظمه بنو كنانة.", "يقترح أشهر كبس بعد ذي الحجة في 1/623 و3/625 و6/628.", "يعيد بناء الوصول إلى المدينة قرابة 28 يونيو 622 ويجعل بدر أبكر بنحو شهرين من المطابقة القياسية."],
+    "status": "modern-reconstruction"
+  },
+  {
+    "id": "van-gent",
+    "title_en": "Robert H. van Gent — Arabian Calendar During the Life of Muhammad and Early Islam",
+    "title_ar": "روبرت فان خنت — التقويم العربي في حياة محمد وبدايات الإسلام",
+    "category": "modern-study",
+    "url": "https://webspace.science.uu.nl/~gent0113/islam/islam_tabcal_early_islam.htm",
+    "facts_en": ["Provides comparative date tables under competing early-Islamic calendar assumptions."],
+    "facts_ar": ["يقدم جداول مقارنة للتواريخ وفق فرضيات تقويمية مبكرة مختلفة."],
+    "status": "computational-reference"
+  },
+  {
+    "id": "zein-elwakil-2021",
+    "title_en": "Ibrahim Zein & Ahmed El-Wakil (2021), On the Origins of the Hijri Calendar",
+    "title_ar": "إبراهيم زين وأحمد الوكيل (2021)، في أصول التقويم الهجري",
+    "category": "modern-study",
+    "url": "https://doi.org/10.3390/rel12010042",
+    "facts_en": ["Challenges Hamidullah's inference that lunisolar intercalation continued through the first ten Hijri years.", "Uses specific date verification by comparing transmitted weekday/month constraints with computed calendars."],
+    "facts_ar": ["يناقش استنتاج حميد الله باستمرار الكبس خلال السنوات العشر الأولى.", "يستخدم التحقق من التواريخ بمقارنة يوم الأسبوع والشهر المنقولين بالحساب."],
+    "status": "modern-critical-study"
+  },
+  {
+    "id": "iranica-calendars",
+    "title_en": "Reza Abdollahy, Encyclopaedia Iranica — Calendars ii. In the Islamic Period",
+    "title_ar": "رضا عبد اللهي، الموسوعة الإيرانية — التقاويم في العصر الإسلامي",
+    "category": "modern-reference",
+    "url": "https://www.iranicaonline.org/articles/calendars/calendars-ii-in-the-islamic-period/",
+    "facts_en": ["Notes climatic meanings in Arabic month names as evidence of earlier seasonal alignment.", "Also summarizes evidence arguing against intercalation in the Prophet's territory during the first decade after Hijrah.", "Distinguishes observed lunar months from computed tabular calendars."],
+    "facts_ar": ["تشير إلى الدلالات المناخية لأسماء الشهور كقرينة على اصطفاف موسمي أقدم.", "وتعرض أيضاً أدلة ضد استمرار الكبس في إقليم النبي خلال العقد الأول بعد الهجرة.", "وتميز بين الرؤية القمرية والتقويم الحسابي الجدولي."],
+    "status": "modern-reference"
+  },
+  {
+    "id": "conrad-1987",
+    "title_en": "Lawrence I. Conrad (1987), Abraha and Muhammad",
+    "title_ar": "لورنس كونراد (1987)، أبرهة ومحمد",
+    "category": "modern-study",
+    "url": "https://doi.org/10.1017/S0041977X00049016",
+    "facts_en": ["Argues that the conventional later-sixth-century chronology contains serious problems, especially the absolute dating of the Year of the Elephant."],
+    "facts_ar": ["يرى أن التسلسل التقليدي لأواخر القرن السادس يواجه مشكلات جدية، ولا سيما التأريخ المطلق لعام الفيل."],
+    "status": "chronology-critique"
+  }
 ]
