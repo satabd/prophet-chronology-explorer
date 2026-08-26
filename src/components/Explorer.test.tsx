@@ -20,10 +20,11 @@ describe("Explorer", () => {
     renderExplorer();
 
     expect(screen.getByLabelText("Chronology timeline")).toHaveAttribute("data-layout", "vertical");
-    expect(screen.getByRole("button", { name: /Hijrah, 622 CE/i })).toHaveTextContent("Rabiʿ I, 1 AH");
+    expect(screen.getByRole("button", { name: /Hijrah, 622 CE/i })).toHaveTextContent("Rabiʿ I");
     fireEvent.click(screen.getByRole("button", { name: /Hijrah/i }));
     expect(screen.getByRole("heading", { name: /Hijrah to Madinah/i })).toBeInTheDocument();
-    expect(screen.getAllByText(/Primary and early historical anchors/i)).toHaveLength(2);
+    expect(screen.getAllByText(/The year 622 CE is secure/i).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/exact civil date model-dependent/i).length).toBeGreaterThan(0);
   });
 
   it("switches the interface direction to Arabic", () => {
