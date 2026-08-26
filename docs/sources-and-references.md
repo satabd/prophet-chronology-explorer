@@ -1,49 +1,70 @@
-# Sources and References
+# Sources and References / المصادر والمراجع
 
-This file defines the source categories used by the research engine.
+This file is the short index. The detailed bilingual source-and-fact register is:
 
-## Primary Historical Sources
+هذا الملف هو الفهرس المختصر. أما السجل التفصيلي ثنائي اللغة للمصادر والحقائق فهو:
 
-### Quran
+**[Research Reference / المرجع البحثي](research-reference.md)**
 
-- Quran 9:36-37 regarding months and Nasi'.
+The complete calculation methodology is:
 
-### Hadith Collections
+والتوثيق الكامل للحسابات هو:
 
-- Sahih Muslim: narration about fasting Monday because it was the day of birth.
-- Sahih al-Bukhari and other collections: Farewell Pilgrimage narrations.
+**[Calendar Calculations / الحسابات التقويمية](calculations.md)**
 
-### Early Sira and History
+---
 
-- Ibn Ishaq / Ibn Hisham: early Sira traditions.
-- Al-Tabari: historical chronology.
+## Source groups / مجموعات المصادر
 
-## Calendar and Astronomy References
+### Primary texts / النصوص الأولية
 
-### Classical Studies
+- Qur'an 9:36–37 — twelve months and nasīʾ / القرآن 9:36–37 — الشهور والنسيء
+- Qur'an 2:185 — Ramadan and revelation / القرآن 2:185 — رمضان ونزول القرآن
+- Qur'an 5:3 — linked in hadith to Arafat / القرآن 5:3 — مرتبطة في الحديث بعرفة
+- Sahih Muslim 1162e — Monday birth/revelation / صحيح مسلم 1162هـ — الاثنين للميلاد والوحي
+- Sahih al-Bukhari 45, 7268 — Arafat on Friday / صحيح البخاري 45 و7268 — عرفة يوم الجمعة
+- Sahih al-Bukhari 4418 — Tabuk seasonal description / صحيح البخاري 4418 — الوصف الموسمي لتبوك
 
-- Al-Biruni: studies of calendars and chronology.
+### Early historical literature / المصادر التاريخية المبكرة
 
-### Modern Research
+- Ibn Ishaq / Ibn Hisham / ابن إسحاق وابن هشام
+- Al-Tabari / الطبري
 
-- Muhammad Hamidullah: reconstruction proposals involving Nasi' and chronology.
-- A. Necati Akgür: studies of calendar reconstruction.
-- Hideyuki Ioh: research on pre-Islamic Meccan calendar.
+### Classical calendar literature / المصادر التقويمية الكلاسيكية
 
-## Data Policy
+- Al-Biruni, *The Chronology of Ancient Nations* / البيروني، الآثار الباقية
 
-Each claim in the application should include:
+### Modern chronology and calendar studies / الدراسات الحديثة
+
+- Mahmud Pasha al-Falaki / محمود باشا الفلكي
+- Muhammad Hamidullah (1969) / محمد حميد الله
+- A. Necati Akgür (1993) / أ. نجاتي أكغور
+- Hideyuki Ioh (2014) / هيديوكي إيوه
+- Robert H. van Gent / روبرت فان خنت
+- Ibrahim Zein & Ahmed El-Wakil (2021) / إبراهيم زين وأحمد الوكيل
+- Encyclopaedia Iranica, Reza Abdollahy / الموسوعة الإيرانية، رضا عبد اللهي
+- Lawrence I. Conrad (1987) / لورنس كونراد
+
+---
+
+## Data rule / قاعدة البيانات
+
+Every historical claim should ultimately contain:
+
+كل دعوى تاريخية يجب أن تحتوي في النهاية على:
 
 ```text
-Claim
-Source
-Source type
-Interpretation
-Confidence
-Models supported
-Models challenged
+claim
+source
+source locator
+source type
+evidence type
+interpretation
+calendar model (if applicable)
+confidence
+conflicts / alternatives
 ```
 
-## Important Research Rule
+A source entry is not evidence until the specific claim drawn from it is stated.
 
-Sources describe evidence. They do not automatically determine the interpretation. The application must show both evidence and competing scholarly readings.
+إدراج اسم المصدر وحده لا يُعد دليلاً حتى تُحدد الدعوى المستخرجة منه صراحة.
