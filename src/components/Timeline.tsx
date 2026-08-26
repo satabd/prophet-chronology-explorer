@@ -1,4 +1,3 @@
-import { scaleLinear } from "d3-scale";
 import type { ResearchEvent } from "@/lib/research";
 import { eventText } from "@/lib/translations";
 
@@ -10,35 +9,40 @@ interface TimelineProps {
 }
 
 const confidenceClass = { high: "confidence-high", medium: "confidence-medium", low: "confidence-low" };
+const confidenceText = {
+  en: { high: "High confidence", medium: "Medium confidence", low: "Experimental" },
+  ar: { high: "ثقة مرتفعة", medium: "ثقة متوسطة", low: "تجريبي" },
+};
 
 export function Timeline({ events, selectedId, onSelect, arabic }: TimelineProps) {
-  const x = scaleLinear().domain([565, 635]).range([4, 96]);
-  const ticks = [570, 580, 590, 600, 610, 620, 630];
-
+  const language = arabic ? "ar" : "en";
   return (
-    <div className="timeline-wrap" aria-label="Chronology timeline">
-      <div className="timeline-grid" aria-hidden="true">
-        {ticks.map((tick) => <span key={tick} style={{ left: `${x(tick)}%` }}><i />{tick}</span>)}
+    <div className="timeline-wrap timeline-vertical" aria-label="Chronology timeline" data-layout="vertical">
+      <div className="vertical-timeline-head">
+        <div><b>{arabic ? "550–650م" : "550–650 CE"}</b><span>{arabic ? "اسحب إلى الأسفل لعرض جميع الأحداث" : "Scroll to inspect every event"}</span></div>
+        <div className="timeline-legend"><span><i className="high" />{arabic ? "مرساة قوية" : "Strong anchor"}</span><span><i className="medium" />{arabic ? "متوسط" : "Moderate"}</span><span><i className="low" />{arabic ? "تجريبي" : "Experimental"}</span></div>
       </div>
-      <div className="era-band"><span>{arabic ? "أواخر العصور القديمة" : "Late Antiquity"}</span><span>{arabic ? "مرحلة الرسالة · 610–632م" : "Prophetic mission · 610–632 CE"}</span></div>
-      <div className="event-track">
-        {events.map((event, index) => {
+      <div className="vertical-event-list">
+        {events.map((event) => {
           const text = eventText(event, arabic);
-          return (
-          <button
-            className={`event-marker ${confidenceClass[event.confidence]} ${selectedId === event.id ? "is-selected" : ""}`}
+          const selected = selectedId === event.id;
+          return <button
             key={event.id}
+            className={`vertical-event ${confidenceClass[event.confidence]} ${selected ? "is-selected" : ""}`}
             onClick={() => onSelect(event.id)}
-            style={{ left: `${x(event.year)}%`, top: `${22 + (index % 3) * 58}px` }}
             aria-label={`${text.short}, ${text.date}`}
           >
-            <span className="marker-dot" />
-            <span className="marker-label">{text.short}</span>
-            <span className="marker-year">{text.date}</span>
-          </button>
-        )})}
+            <span className="vertical-year"><strong>{Math.floor(event.year)}</strong><small>{arabic ? "م" : "CE"}</small></span>
+            <span className="vertical-node" aria-hidden="true"><i /></span>
+            <span className="vertical-event-body">
+              <span className="vertical-event-title"><b>{text.short}</b><em className={`badge ${event.confidence}`}>{confidenceText[language][event.confidence]}</em></span>
+              <span className="date-details"><span><small>{arabic ? "التاريخ الميلادي" : "CIVIL DATE"}</small>{text.date}</span><span><small>{arabic ? "التاريخ الهجري" : "HIJRI REFERENCE"}</small>{text.hijri}</span></span>
+              <span className="event-summary">{arabic ? event.summaryAr : event.summary}</span>
+            </span>
+            <span className="select-indicator">{selected ? (arabic ? "محدد" : "Selected") : (arabic ? "عرض الأدلة" : "View evidence")}</span>
+          </button>;
+        })}
       </div>
-      <div className="timeline-legend"><span><i className="high" />{arabic ? "مرساة قوية" : "Strong anchor"}</span><span><i className="medium" />{arabic ? "متوسط" : "Moderate"}</span><span><i className="low" />{arabic ? "تجريبي" : "Experimental"}</span></div>
     </div>
   );
 }

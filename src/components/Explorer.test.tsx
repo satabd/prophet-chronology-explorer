@@ -19,9 +19,11 @@ describe("Explorer", () => {
   it("opens a source-linked detail panel when an event is selected", () => {
     renderExplorer();
 
+    expect(screen.getByLabelText("Chronology timeline")).toHaveAttribute("data-layout", "vertical");
+    expect(screen.getByRole("button", { name: /Hijrah, 622 CE/i })).toHaveTextContent("Rabiʿ I, 1 AH");
     fireEvent.click(screen.getByRole("button", { name: /Hijrah/i }));
     expect(screen.getByRole("heading", { name: /Hijrah to Madinah/i })).toBeInTheDocument();
-    expect(screen.getByText(/Primary and early historical anchors/i)).toBeInTheDocument();
+    expect(screen.getAllByText(/Primary and early historical anchors/i)).toHaveLength(2);
   });
 
   it("switches the interface direction to Arabic", () => {
